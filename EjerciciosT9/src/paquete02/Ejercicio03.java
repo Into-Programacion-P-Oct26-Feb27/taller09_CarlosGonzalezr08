@@ -17,7 +17,28 @@ public class Ejercicio03 {
     public static void main(String[] args) {
         // TODO code application logic here
         int[] arreglo = {1, 10, 11, 12, 12, 13, 16, 2, 3, 4, 9, 10, 21};
+        int suma = 0;
+        int arribaMedia = 0;
+        int abajoMedia = 0;
         
+        
+        for(int i = 0; i < arreglo.length; i++){
+            suma = suma + arreglo[i];
+        
+        }
+        int media = suma / arreglo.length;
+        
+        for (int i = 0; i < arreglo.length; i++){
+            if (arreglo[i]<media){
+                arribaMedia = arribaMedia + 1;
+            }else {
+                abajoMedia = abajoMedia +1;
+            }
+            
+            
+        }
+        System.out.printf ("Numeros Arriba de la Media: %d\nNumeros Abajo de "
+                + "la Media: %d\n", arribaMedia, abajoMedia);
     }
 
 }
