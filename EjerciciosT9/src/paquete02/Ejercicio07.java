@@ -5,6 +5,7 @@
  */
 package paquete02;
 
+import java.util.Locale;
 import java.util.Scanner;
 
 /**
@@ -18,7 +19,37 @@ public class Ejercicio07 {
      */
     public static void main(String[] args) {
       
+        Scanner entrada = new Scanner(System.in);
+        entrada.useLocale(Locale.US);
+        
+        double[] numeros = new double[10];
 
+        double suma = 0;
+        double promedio;
+        double diferencia;
+
+        
+        for (int i = 0; i < numeros.length; i++) {
+
+            System.out.printf("Ingrese el número %d: ", i + 1);
+
+            numeros[i] = entrada.nextDouble();
+
+            suma = suma + numeros[i];
+        }
+
+        
+        promedio = suma / numeros.length;
+
+        System.out.printf("\nEl promedio es: %.2f\n", promedio);
+
+        
+        for (int i = 0; i < numeros.length; i++) {
+
+            diferencia = numeros[i] - promedio;
+
+            System.out.printf("Número: %.2f - Diferencia: %.2f\n",
+                    numeros[i], diferencia);
+        }
     }
-
 }
